@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "MuscleMap",
+    "slug": "musclemap",
+    "version": "1.2.5",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/MUSCLEMAPsplashscreen.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#09090b"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anthonyjomarq.musclemap"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#09090b"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anthonyjomarq.musclemap",
+      "versionCode": 4,
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.anthonyjomarq.musclemap",
+      "softwareKeyboardLayoutMode": "resize",
+      "permissions": ["VIBRATE"],
+      "blockedPermissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": ["expo-router", "@sentry/react-native"],
+    "scheme": "musclemap",
+    "extra": {
+      "firebaseApiKey": null,
+      "firebaseAuthDomain": null,
+      "firebaseProjectId": null,
+      "firebaseStorageBucket": null,
+      "firebaseMessagingSenderId": null,
+      "firebaseAppId": null,
+      "sentryDsn": "${SENTRY_DSN}",
+      "googlePlayLicenseKey": null,
+      "googleAnalyticsId": null,
+      "appEnv": "production",
+      "router": {},
+      "eas": {
+        "projectId": "add23cea-20c4-45e7-95ca-73dbcfc583b6"
+      }
+    }
+  }
+}
